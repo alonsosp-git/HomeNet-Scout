@@ -1,0 +1,36 @@
+HomeNet Scout
+Copyright 2026 The HomeNet Scout authors
+
+This product is licensed under the Apache License, Version 2.0 (see LICENSE).
+
+Original work
+-------------
+All source code, user-interface markup and styles, the logo (an inline SVG
+drawing), sample/demo data, report templates, filter descriptions and
+documentation in this distribution were written for HomeNet Scout. The demo
+data uses invented company and product names ("Demo Router Co.", "Sample
+Audio Co.", etc.); any resemblance to real products is coincidental.
+
+Icons shown in the interface are standard Unicode emoji characters. They are
+drawn by the fonts of your operating system; no icon image files are included.
+
+Third-party software
+--------------------
+HomeNet Scout has no third-party runtime dependencies. It runs on the Python
+standard library, which you install separately. See THIRD_PARTY_LICENSES.md.
+
+Data you can import
+-------------------
+The optional MAC manufacturer list (oui.csv) is a public listing published by
+the IEEE Registration Authority. It is not included in this distribution. If
+you import it, it stays on your computer and is subject to the IEEE's terms.
+
+Trademarks
+----------
+To help you recognise your own equipment, device labels and service names
+may mention the product, brand or protocol a device appears to be (for
+example a streaming stick, smart speaker or printer brand). This is purely
+descriptive identification; names that devices report about themselves are
+shown as supplied. All trademarks are the property of their respective
+owners. HomeNet Scout is not affiliated with, endorsed by, or sponsored by
+any of them, and uses none of their code, designs, icons or content.

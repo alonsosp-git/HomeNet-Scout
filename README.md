@@ -1,5 +1,3 @@
-# HomeNet-Scout
-Home network scanner and intrusion monitor in a single Python file. Finds and identifies every device, flags security risks with plain-language fixes, and watches live for ARP spoofing, port scans, rogue DHCP and unknown devices. Built-in packet viewer, offline, no dependencies, no cloud.
 # HomeNet Scout
 
 Find every device on your home network, see what each one is, check it for security problems, and watch for intruders in real time. Everything runs on your own computer.
